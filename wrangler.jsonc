@@ -1,0 +1,15 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "subnetsurveyor",
+  "compatibility_date": "2026-12-01",
+  // Static files only. They sit in a subnetsurveyor folder so their paths
+  // match the address the game is served from.
+  "assets": { "directory": "./public" },
+  // Only these paths go to the game. Everything else on philbuchanon.com
+  // stays with the portfolio Worker.
+  "routes": [
+    { "pattern": "philbuchanon.com/subnetsurveyor*", "zone_name": "philbuchanon.com" },
+    { "pattern": "philbuchanon.com/subnetsurveyor/*", "zone_name": "philbuchanon.com" }
+  ],
+  "workers_dev": false
+}
