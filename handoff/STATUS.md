@@ -30,3 +30,10 @@ None set. The game is finished and live, and there is no work in progress.
 - **Cloudflare:** OPEN. Phillip has not said what each assistant may and may not do
 
 Until these are filled in, neither line gives permission for anything. Ask Phillip.
+
+## Copy and style
+
+- No em dashes in game copy, the README or docs
+- Put one blank line between separate paragraphs, tips or stat lines, and one between a question or prompt and the table or menu under it. Never use double blank lines
+- Wherever customer satisfaction is mentioned, it reads 93–96%
+- Only `public/` is served by the game website; keep `handoff/` at the repository root
